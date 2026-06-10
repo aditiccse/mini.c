@@ -1,0 +1,16 @@
+Problem Statement: Write a menu driven program for a 2d graphics editor in C using * and _.
+
+1. Write functions to draw objects: circle, rectangle, line, and triangle.
+2. You should be able to add objects to the picture, delete objects from the picture, and
+3. Use a 2d array of characters to store the picture.
+4. Write a function to display the picture.
+Additionally, you can use the ncurses package to create menus and draw pictures.
+
+Conversation:
+
+User: "Problem Statement: Write a menu driven program for a 2d graphics editor in C using * and _.\n\n1. Write functions to draw objects: circle, rectangle, line, and triangle.\n2. You should be able to      add objects to the picture,      delete objects from the picture, and\n3. Use a 2d array of characters to store the picture.\n4. Write a function to display the picture. Additionally, you can use the ncurses package to create menus and draw pictures."
+Assistant: "Checking the current folder so I can add the C program file in the right place.Finding a valid filesystem path so the program file can be written safely.Creating the C source file for the 2D graphics editor program."
+
+User: "give a file named \"prompt.txt\" with all the above prompts and their corresponding conversations"
+Assistant: "Checking available filesystem locations so I can place the file correctly."
+Assistant: "I found the Windows filesystem. Writing `prompt.txt` under your user folder now."
